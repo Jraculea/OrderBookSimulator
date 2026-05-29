@@ -1,6 +1,16 @@
-# Order Book Simulator
+# <p align="center">Order Book Simulator</p>
 
-A multithreaded C++20 limit order book engine with price-time priority in-memory matching, multiple order types, and an interactive terminal UI.
+*<p align="center">A multithreaded C++20 limit order book engine with price-time priority in-memory matching, multiple order types, and an interactive terminal UI.</p>*
+
+## Table of Contents
+
+- [Features](#features)
+- [Architecture](#architecture)
+- [Build](#build)
+- [Usage](#usage)
+- [Configuration](#configuration)
+- [Design Notes](#design-notes)
+- [License](#license)
 
 ## Features
 
@@ -34,7 +44,7 @@ src/
     └── Structs/          # TradeInfo, LevelInfo, OperationTimer
 ```
 
-### Matching model
+### Matching Model
 
 - Bids (buy orders) are stored in descending price order, asks (sell orders) in ascending price order
 - Orders at the same price level are sorted by FIFO logic (allowing price-time priority)
@@ -69,7 +79,7 @@ cmake --build build
 
 The executable is written to `build/OrderBookSimulator` (or `build/OrderBookSimulator.exe` on Windows).
 
-### Direct compilation
+### Direct Compilation
 
 From the `src/` directory:
 
@@ -118,7 +128,7 @@ Constants can be modified if desired (`src/Headers/Namespaces/`):
 | `MinPrice` / `MaxPrice` | `SimulatorConstants` | 9500 / 10500 | Random order price range (cents) |
 | `SeedOrderCount` | `SimulatorConstants` | 40 | Initial orders added at startup |
 
-## Design notes
+## Design Notes
 
 - **Modify** is implemented as cancel-then-re-add while preserving the original order type. Validation runs before cancellation so a rejected modification does not destroy the existing order.
 - **Market orders** are converted to a limit price at the best opposing quote for matching, then any unfilled remainder is removed rather than left on the book.
