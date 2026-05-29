@@ -1,0 +1,26 @@
+[
+  {
+    "directory": "c:/Users/jxsti/Downloads/CS Projects/OrderBookSimulator",
+    "file": "src/main.cpp",
+    "arguments": [
+      "C:/msys64/ucrt64/bin/g++.exe",
+      "-std=c++20",
+      "-I",
+      "src",
+      "-c",
+      "src/main.cpp"
+    ]
+  },
+  {
+    "directory": "c:/Users/jxsti/Downloads/CS Projects/OrderBookSimulator",
+    "file": "src/OrderBook.cpp",
+    "arguments": [
+      "C:/msys64/ucrt64/bin/g++.exe",
+      "-std=c++20",
+      "-I",
+      "src",
+      "-c",
+      "src/OrderBook.cpp"
+    ]
+  }
+]
